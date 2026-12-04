@@ -11,11 +11,11 @@ imports runs it.
 
 ```nix
 {
-  inputs.dylan-jude = "github:<owner>/dylan-jude";
+  inputs.dylan-jude = "github:something-in-reality/dylan-jude.com";
   nixos = { inputs, pkgs, ... }: {
     locket.runner.apps.dylan-jude = {
       component = "${inputs.dylan-jude.packages.${pkgs.stdenv.hostPlatform.system}.default}/component.wasm";
-      ingress = [ "dylan-jude.example.com" ];
+      ingress = [ "dylan-jude.com" "www.dylan-jude.com" ];
     };
   };
 }
