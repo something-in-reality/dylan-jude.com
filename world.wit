@@ -1,0 +1,6 @@
+package app:dylan-jude;
+
+/// Answers `src/index.html` at `/`.
+world dylan-jude {
+    export wasi:http/handler@0.3.2;
+}
